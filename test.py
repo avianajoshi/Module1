@@ -1,4 +1,5 @@
-secret = 53
+import random
+secret = random.randint(1,100)
 hearts = 5
 while range(1,6):
     answer = int(input("What number do you think i have thought of? "))
@@ -12,11 +13,13 @@ while range(1,6):
         print(f"You have {hearts} hearts left.")
         if hearts == 0:
             print(f"Sorry! You lose the answer was, {secret}.")
+            exit(0)
     else:
         print("Your answer was too low.")
         hearts = hearts - 1
         print(f"You have {hearts} hearts left.")
         if hearts == 0:
             print(f"Sorry! You lose the answer was, {secret}.")
+            exit(0)
 
 print(f"Good job! You won with {hearts} hearts left!")
